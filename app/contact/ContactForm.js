@@ -10,7 +10,7 @@ const TOPICS = [
   "Other",
 ];
 
-export default function ContactForm({ email }) {
+export default function ContactForm({ email, accessKey }) {
   const [state, setState] = useState("idle"); // idle | sending | sent | error
   const [error, setError] = useState("");
 
@@ -18,32 +18,35 @@ export default function ContactForm({ email }) {
     e.preventDefault();
     const form = e.currentTarget;
     const data = Object.fromEntries(new FormData(form).entries());
+    if (data.botcheck) return; // spam trap filled in
     setState("sending");
     setError("");
     try {
-      const res = await fetch("/api/contact", {
+      const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          access_key: accessKey,
+          subject: `[Crumbl Cookie Spoiler] ${data.topic} from ${data.name}`,
+          from_name: "Crumbl Cookie Spoiler contact form",
+          name: data.name,
+          email: data.email,
+          replyto: data.email,
+          topic: data.topic,
+          message: data.message,
+          page: "crumblcookiespoiler.com/contact",
+        }),
       });
-      if (res.ok) {
+      const j = await res.json().catch(() => ({}));
+      if (res.ok && j.success !== false) {
         setState("sent");
         form.reset();
         return;
       }
-      if (res.status === 503) {
-        // Form delivery isn't switched on yet: open the visitor's email app with the message filled in.
-        const subject = encodeURIComponent(`[${data.topic || "Contact"}] from ${data.name || "a reader"}`);
-        const body = encodeURIComponent(`${data.message || ""}\n\n${data.name || ""}\n${data.email || ""}`);
-        window.location.href = `mailto:${email}?subject=${subject}&body=${body}`;
-        setState("idle");
-        return;
-      }
-      const j = await res.json().catch(() => ({}));
-      setError(j.error || "Something went wrong. Please email us instead.");
+      setError("We couldn't send your message right now. Please email us instead:");
       setState("error");
     } catch {
-      setError("Something went wrong. Please email us instead.");
+      setError("We couldn't send your message right now. Please email us instead:");
       setState("error");
     }
   }
@@ -95,7 +98,7 @@ export default function ContactForm({ email }) {
       {/* Spam trap: people never see or fill this field. */}
       <label className="hp" aria-hidden="true">
         Leave this empty
-        <input name="website" type="text" tabIndex={-1} autoComplete="off" />
+        <input name="botcheck" type="checkbox" tabIndex={-1} autoComplete="off" />
       </label>
       <p className="form-note">We use your email only to reply to you. We never share it or add you to a list.</p>
       {state === "error" && (

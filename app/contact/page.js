@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ContactForm from "./ContactForm";
-import { SITE, SITE_NAME, CONTACT_EMAIL, AUTHOR, orgLd, personLd, websiteLd } from "../../lib/site";
+import { SITE, SITE_NAME, CONTACT_EMAIL, WEB3FORMS_KEY, AUTHOR, orgLd, personLd, websiteLd } from "../../lib/site";
 
 const UPDATED = "2026-12-31";
 const TITLE = "Contact Crumbl Cookie Spoiler: Corrections, Tips & Questions";
@@ -106,7 +106,7 @@ export default function Contact() {
       <section className="wrap contact-grid" aria-label="Ways to reach us">
         <div className="contact-main">
           <h2 id="form-h">Send us a message</h2>
-          <ContactForm email={CONTACT_EMAIL} />
+          <ContactForm email={CONTACT_EMAIL} accessKey={WEB3FORMS_KEY} />
         </div>
 
         <aside className="contact-side">
