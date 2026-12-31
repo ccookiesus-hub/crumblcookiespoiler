@@ -17,6 +17,7 @@ export default function SiteFooter() {
             <Link href="/about">About</Link>
             <Link href="/contact">Contact</Link>
             <Link href="/privacy-policy">Privacy Policy</Link>
+            <Link href="/disclaimer">Disclaimer</Link>
           </nav>
           <p>© {new Date().getFullYear()} crumblcookiespoiler.com</p>
         </div>

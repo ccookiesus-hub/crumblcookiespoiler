@@ -291,7 +291,8 @@ export default function About() {
           </p>
           <p>
             To order, find official prices or contact Crumbl, use the Crumbl app or{" "}
-            <a href="https://crumblcookies.com" rel="noopener">crumblcookies.com</a>.
+            <a href="https://crumblcookies.com" rel="noopener">crumblcookies.com</a>. Read our full{" "}
+            <Link href="/disclaimer">Disclaimer</Link>.
           </p>
         </div>
       </section>

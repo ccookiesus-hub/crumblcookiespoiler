@@ -303,3 +303,11 @@ h3.sub { font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-sp
   .policy-toc { position: static; }
 }
 .policy .intro .source { margin-bottom: 14px; }
+
+/* Disclaimer */
+.policy-body .in-short p { margin: 0; }
+.allergy-box { background: #fff4ee; border: 1px solid #f1c7b3; border-left: 5px solid var(--accent); border-radius: 12px; padding: 14px 18px; margin: 0 0 14px; }
+.allergy-box p { margin: 0; }
+.allergy-title { font-weight: 700; color: #9b2c0b; margin-bottom: 4px !important; }
+.policy-body li .tag { font-size: 0.78rem; }
+.policy-body .in-short { margin-bottom: 14px; }
