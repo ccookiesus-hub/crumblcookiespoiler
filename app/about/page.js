@@ -258,7 +258,8 @@ export default function About() {
 
         <h3 className="h3">Corrections</h3>
         <p className="prose">
-          If you spot a mistake, email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. We check every report
+          If you spot a mistake, email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> or use our{" "}
+          <Link href="/contact">contact form</Link>. We check every report
           against a source before changing anything. When a fix is confirmed, we update the page and its "last updated" date.
         </p>
       </section>
@@ -298,8 +299,9 @@ export default function About() {
       <section className="wrap" aria-labelledby="contact-h">
         <h2 id="contact-h">Contact us</h2>
         <div className="contact">
-          <p>Questions, corrections or spoiler tips: reach Miles by email. We read every message.</p>
+          <p>Questions, corrections or spoiler tips: reach Miles by email or through our contact form. We read every message.</p>
           <a className="btn" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+          <Link className="btn btn-ghost" href="/contact">Contact form</Link>
         </div>
       </section>
 
