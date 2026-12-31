@@ -276,3 +276,30 @@ h3.sub { font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-sp
 }
 .standards.help-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 900px; }
 @media (max-width: 600px) { .standards.help-grid { grid-template-columns: 1fr; } }
+
+/* Privacy policy */
+.policy-grid { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 40px; align-items: start; margin-top: 28px; }
+.policy-toc { position: sticky; top: 16px; background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; font-size: 0.92rem; }
+.toc-title { margin: 0 0 8px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.policy-toc ol { margin: 0; padding-left: 1.3em; }
+.policy-toc li { padding: 3px 0; }
+.policy-toc a { color: var(--ink); text-decoration: none; }
+.policy-toc a:hover { color: var(--accent); text-decoration: underline; }
+.policy-body { max-width: 760px; }
+.policy-body > p, .policy-body > ul { margin: 0 0 14px; }
+.policy-body ul { padding-left: 1.3em; }
+.policy-body li { margin-bottom: 6px; }
+.policy-body h3 { font-size: 1.05rem; margin: 20px 0 8px; }
+.policy-h { margin: 40px 0 12px; scroll-margin-top: 16px; font-size: clamp(1.3rem, 2.6vw, 1.6rem); }
+.policy-n { color: var(--accent); }
+.in-short { background: var(--paper); border: 1px solid var(--line); border-left: 5px solid var(--dough); border-radius: 12px; padding: 14px 20px; }
+.in-short-title { margin: 0 0 6px; font-weight: 700; }
+.in-short ul { margin: 0; }
+.table-wrap { overflow-x: auto; margin: 0 0 14px; }
+.table-wrap .labels { max-width: none; }
+.policy code { font-size: 0.9em; background: #f7ecdc; padding: 1px 6px; border-radius: 6px; }
+@media (max-width: 860px) {
+  .policy-grid { grid-template-columns: 1fr; gap: 20px; }
+  .policy-toc { position: static; }
+}
+.policy .intro .source { margin-bottom: 14px; }

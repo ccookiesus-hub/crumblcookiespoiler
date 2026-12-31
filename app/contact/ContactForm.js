@@ -100,7 +100,10 @@ export default function ContactForm({ email, accessKey }) {
         Leave this empty
         <input name="botcheck" type="checkbox" tabIndex={-1} autoComplete="off" />
       </label>
-      <p className="form-note">We use your email only to reply to you. We never share it or add you to a list.</p>
+      <p className="form-note">
+        We use your email only to reply to you. We never share it or add you to a list. See our{" "}
+        <a href="/privacy-policy">Privacy Policy</a>.
+      </p>
       {state === "error" && (
         <p className="form-error" role="alert">
           {error} <a href={`mailto:${email}`}>{email}</a>
