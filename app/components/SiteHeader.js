@@ -11,7 +11,7 @@ export default function SiteHeader() {
         </Link>
         <nav className="nav" aria-label="Site">
           <a href="/">Home</a>
-          <a href="/about/">About</a>
+          <a href="/about">About</a>
         </nav>
       </div>
     </header>

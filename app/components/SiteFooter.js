@@ -14,7 +14,7 @@ export default function SiteFooter() {
           </p>
           <nav className="footer-links" aria-label="Site">
             <Link href="/">Home</Link>
-            <Link href="/about/">About</Link>
+            <Link href="/about">About</Link>
             <a href="mailto:ccookiesus@gmail.com">Contact</a>
           </nav>
           <p>© {new Date().getFullYear()} crumblcookiespoiler.com</p>

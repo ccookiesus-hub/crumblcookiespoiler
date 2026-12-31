@@ -10,10 +10,10 @@ const DESC =
 export const metadata = {
   title: { absolute: TITLE },
   description: DESC,
-  alternates: { canonical: "/about/" },
+  alternates: { canonical: "/about" },
   openGraph: {
     type: "profile",
-    url: `${SITE}/about/`,
+    url: `${SITE}/about`,
     siteName: SITE_NAME,
     title: TITLE,
     description: DESC,
@@ -87,8 +87,8 @@ export default function About() {
       personLd,
       {
         "@type": "AboutPage",
-        "@id": `${SITE}/about/#webpage`,
-        url: `${SITE}/about/`,
+        "@id": `${SITE}/about#webpage`,
+        url: `${SITE}/about`,
         name: TITLE,
         description: DESC,
         isPartOf: { "@id": `${SITE}/#website` },
@@ -96,19 +96,19 @@ export default function About() {
         mainEntity: { "@id": `${SITE}/#miles-leo` },
         dateModified: UPDATED,
         inLanguage: "en-US",
-        breadcrumb: { "@id": `${SITE}/about/#breadcrumb` },
+        breadcrumb: { "@id": `${SITE}/about#breadcrumb` },
       },
       {
         "@type": "BreadcrumbList",
-        "@id": `${SITE}/about/#breadcrumb`,
+        "@id": `${SITE}/about#breadcrumb`,
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-          { "@type": "ListItem", position: 2, name: "About", item: `${SITE}/about/` },
+          { "@type": "ListItem", position: 2, name: "About", item: `${SITE}/about` },
         ],
       },
       {
         "@type": "FAQPage",
-        "@id": `${SITE}/about/#faq`,
+        "@id": `${SITE}/about#faq`,
         mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
       },
     ],
