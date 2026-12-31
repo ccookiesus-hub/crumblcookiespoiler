@@ -101,8 +101,8 @@ export default function ContactForm({ email, accessKey }) {
         <input name="botcheck" type="checkbox" tabIndex={-1} autoComplete="off" />
       </label>
       <p className="form-note">
-        We use your email only to reply to you. We never share it or add you to a list. See our{" "}
-        <a href="/privacy-policy">Privacy Policy</a>.
+        We use your email only to reply to you. We never share it or add you to a list. By sending, you agree
+        to our <a href="/terms-of-service">Terms of Service</a> and <a href="/privacy-policy">Privacy Policy</a>.
       </p>
       {state === "error" && (
         <p className="form-error" role="alert">

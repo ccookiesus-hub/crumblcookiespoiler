@@ -311,3 +311,18 @@ h3.sub { font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-sp
 .allergy-title { font-weight: 700; color: #9b2c0b; margin-bottom: 4px !important; }
 .policy-body li .tag { font-size: 0.78rem; }
 .policy-body .in-short { margin-bottom: 14px; }
+
+/* Terms of Service */
+.glance { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 900px; }
+.glance li { background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--dough); border-radius: 16px; padding: 14px 18px; }
+.glance p { margin: 0; }
+.glance-title { font-weight: 700; margin-bottom: 4px !important; }
+.do-dont { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0 0 14px; }
+.do-dont > div { border-radius: 14px; padding: 14px 18px; border: 1px solid var(--line); }
+.do-dont .do { background: var(--ok-bg); border-color: #b9dcc6; }
+.do-dont .dont { background: #fff4ee; border-color: #f1c7b3; }
+.dd-title { font-weight: 700; margin: 0 0 6px; }
+.do .dd-title { color: var(--ok); }
+.dont .dd-title { color: #9b2c0b; }
+.do-dont ul { margin: 0; padding-left: 1.2em; }
+@media (max-width: 700px) { .glance, .do-dont { grid-template-columns: 1fr; } }

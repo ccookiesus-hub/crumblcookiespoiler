@@ -5,5 +5,6 @@ export default function sitemap() {
     { url: "https://crumblcookiespoiler.com/contact", lastModified: "2026-12-31", changeFrequency: "yearly", priority: 0.3 },
     { url: "https://crumblcookiespoiler.com/privacy-policy", lastModified: "2026-12-31", changeFrequency: "yearly", priority: 0.2 },
     { url: "https://crumblcookiespoiler.com/disclaimer", lastModified: "2026-12-31", changeFrequency: "yearly", priority: 0.2 },
+    { url: "https://crumblcookiespoiler.com/terms-of-service", lastModified: "2026-12-31", changeFrequency: "yearly", priority: 0.2 },
   ];
 }
