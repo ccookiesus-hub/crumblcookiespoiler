@@ -45,7 +45,9 @@
     {
      "name": "Chocolate Chip Cookie",
      "kind": "Cookie",
-     "slot": "classic"
+     "slot": "classic",
+     "img": "/flavors/chocolate-chip-cookie-lg.webp",
+     "img_small": "/flavors/chocolate-chip-cookie-sm.webp"
     },
     {
      "name": "Pink Sugar Cookie",
@@ -55,7 +57,9 @@
     {
      "name": "Chocolate Chip Cookie Thin",
      "kind": "Cookie Thin",
-     "slot": "thin"
+     "slot": "thin",
+     "img": "/flavors/chocolate-chip-cookie-thin-lg.webp",
+     "img_small": "/flavors/chocolate-chip-cookie-thin-sm.webp"
     }
    ],
    "checked": "2026-12-30",
@@ -85,7 +89,8 @@
      "tag": "Returning",
      "note": "If you liked Crumbl's classic Tres Leches, this is the fruitier version. Eat it with a fork and keep it cold.",
      "img": "/flavors/strawberry-tres-leches-cake-lg.webp",
-     "img_small": "/flavors/strawberry-tres-leches-cake-sm.webp"
+     "img_small": "/flavors/strawberry-tres-leches-cake-sm.webp",
+     "alt": "Crumbl Strawberry Tres Leches Cake topped with piped whipped cream and strawberry dust"
     },
     {
      "name": "White Drop Cookie ft. Hershey's Cookies 'n' Creme",
@@ -100,7 +105,10 @@
      },
      "cal": 740,
      "note": "It's the pick for anyone who loves white chocolate more than milk chocolate.",
-     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/d84fbffb-2ef0-43f2-b6ba-d2a9d317e397_WhiteChocolateCookiesCreamCookies_OverheadAerial_NoShadow_TECH.png"
+     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/d84fbffb-2ef0-43f2-b6ba-d2a9d317e397_WhiteChocolateCookiesCreamCookies_OverheadAerial_NoShadow_TECH.png",
+     "img": "/flavors/white-drop-cookie-ft-hersheys-cookies-n-creme-lg.webp",
+     "img_small": "/flavors/white-drop-cookie-ft-hersheys-cookies-n-creme-sm.webp",
+     "alt": "Crumbl White Drop Cookie topped with melted Hershey's Cookies 'n' Creme and a candy bar piece"
     },
     {
      "name": "Snickerdoodle Skillet Cookie",
@@ -115,7 +123,10 @@
      },
      "cal": 690,
      "note": "Think of a classic snickerdoodle turned into a spoon dessert.",
-     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/fc5220ef-5ce3-43b7-a1ed-d237dcd09898_SnickerdoodleSkilletCookie_OverheadAerial_NoShadow_TECH.png"
+     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/fc5220ef-5ce3-43b7-a1ed-d237dcd09898_SnickerdoodleSkilletCookie_OverheadAerial_NoShadow_TECH.png",
+     "img": "/flavors/snickerdoodle-skillet-cookie-lg.webp",
+     "img_small": "/flavors/snickerdoodle-skillet-cookie-sm.webp",
+     "alt": "Crumbl Snickerdoodle Skillet Cookie with a scoop of cinnamon mousse, crumble and white drizzle"
     },
     {
      "name": "Cookie Dough Cookie",
@@ -130,7 +141,10 @@
      },
      "cal": 850,
      "note": "It's the richest cookie on this week's menu, so it's a good one to split.",
-     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/307d8893-0148-4853-b502-635e5e8b30fc_CookieDough_OverheadAerial_NoShadow_TECH.png"
+     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/307d8893-0148-4853-b502-635e5e8b30fc_CookieDough_OverheadAerial_NoShadow_TECH.png",
+     "img": "/flavors/cookie-dough-cookie-lg.webp",
+     "img_small": "/flavors/cookie-dough-cookie-sm.webp",
+     "alt": "Crumbl Cookie Dough Cookie with cookie dough frosting, dough bites and mini chocolate chips"
     },
     {
      "name": "Pink Velvet Cake Cookie",
@@ -145,7 +159,10 @@
      },
      "cal": 690,
      "note": "It tastes more like a cupcake than a crisp cookie.",
-     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/94efc6a8-346c-4aa5-a69f-ead7c369bd72__PinkVelvetCake_OverheadAerial_NoShadow_TECH.png"
+     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/94efc6a8-346c-4aa5-a69f-ead7c369bd72__PinkVelvetCake_OverheadAerial_NoShadow_TECH.png",
+     "img": "/flavors/pink-velvet-cake-cookie-lg.webp",
+     "img_small": "/flavors/pink-velvet-cake-cookie-sm.webp",
+     "alt": "Crumbl Pink Velvet Cake Cookie with a swirl of cream cheese frosting and pink cake crumbs"
     },
     {
      "name": "Galaxy Brownie Cookie",
@@ -161,7 +178,10 @@
      "cal": 630,
      "tag": "Returning",
      "note": "At 630 calories, it's the lightest of this week's rotating flavors.",
-     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/9f521b5c-0706-472c-88b7-f2baa5d2a665_GalaxyBrownieCookie_OverheadAerial_NoShadow_TECH.png"
+     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/9f521b5c-0706-472c-88b7-f2baa5d2a665_GalaxyBrownieCookie_OverheadAerial_NoShadow_TECH.png",
+     "img": "/flavors/galaxy-brownie-cookie-lg.webp",
+     "img_small": "/flavors/galaxy-brownie-cookie-sm.webp",
+     "alt": "Crumbl Galaxy Brownie Cookie with fudge glaze and rainbow candy chips"
     },
     {
      "name": "Frosty Cocoa Cake: Caramel Toffee",
@@ -176,7 +196,10 @@
      },
      "cal": 1030,
      "note": "It's the highest-calorie item on the menu this week and easily serves two or more.",
-     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/f4dc0a3c-a409-4b1f-b8c0-75f3388fdb5c_FrostyCocoaCakeftCaramelToffee_NoSticker_FlyingAerial_TECH.png"
+     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/f4dc0a3c-a409-4b1f-b8c0-75f3388fdb5c_FrostyCocoaCakeftCaramelToffee_NoSticker_FlyingAerial_TECH.png",
+     "img": "/flavors/frosty-cocoa-cake-caramel-toffee-lg.webp",
+     "img_small": "/flavors/frosty-cocoa-cake-caramel-toffee-sm.webp",
+     "alt": "Crumbl Frosty Cocoa Cake: Caramel Toffee cup with cocoa cake, mousse layers and a toasted marshmallow"
     },
     {
      "name": "New Year's Eve Pink Sugar Cookie",
@@ -192,7 +215,10 @@
      "cal": 760,
      "served": "Chilled",
      "note": "Same soft center and almond frosting as the regular Pink Sugar.",
-     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/a264de20-0d28-4024-acad-431261b22bf5_NYESugarCookie_OverheadAerial_NoShadow_TECH.png"
+     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/a264de20-0d28-4024-acad-431261b22bf5_NYESugarCookie_OverheadAerial_NoShadow_TECH.png",
+     "img": "/flavors/new-years-eve-pink-sugar-cookie-lg.webp",
+     "img_small": "/flavors/new-years-eve-pink-sugar-cookie-sm.webp",
+     "alt": "Crumbl New Year's Eve Pink Sugar Cookie with pink almond frosting and edible gold shimmer"
     },
     {
      "name": "Chocolate Chip Cookie",
@@ -208,7 +234,10 @@
      "cal": 540,
      "served": "Warm",
      "note": "It's on the menu every week.",
-     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/10db2c83-4f24-47dd-9b8f-51ef82636743_ChocolateChipCookie_OverheadAerial_NoShadow_TECH.png"
+     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/10db2c83-4f24-47dd-9b8f-51ef82636743_ChocolateChipCookie_OverheadAerial_NoShadow_TECH.png",
+     "img": "/flavors/chocolate-chip-cookie-lg.webp",
+     "img_small": "/flavors/chocolate-chip-cookie-sm.webp",
+     "alt": "Crumbl Chocolate Chip Cookie with melted milk and semi-sweet chocolate chunks"
     },
     {
      "name": "Chocolate Chip Cookie Thin",
@@ -223,7 +252,10 @@
      },
      "cal": 170,
      "note": "At 170 calories, it's the lightest item on the Crumbl menu.",
-     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/d560388d-e7d3-4a9c-a4ca-23bc42082f2a_ChocolateChipCookieThins_FlyingAerial_TECH_2.png"
+     "img_source": "https://crumbl.video/cdn-cgi/image/width=640,format=auto,quality=80/https://crumbl.video/d560388d-e7d3-4a9c-a4ca-23bc42082f2a_ChocolateChipCookieThins_FlyingAerial_TECH_2.png",
+     "img": "/flavors/chocolate-chip-cookie-thin-lg.webp",
+     "img_small": "/flavors/chocolate-chip-cookie-thin-sm.webp",
+     "alt": "Crumbl Chocolate Chip Cookie Thin with crisp golden edges and chocolate chips"
     }
    ],
    "theme": "It's the last lineup of 2026: seven limited-time flavors plus three everyday cookies.",
