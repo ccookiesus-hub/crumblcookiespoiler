@@ -127,6 +127,11 @@ export default function Privacy() {
             address, the topic you choose and your message, plus anything else you decide to include, such as a link or a
             screenshot for a spoiler tip.
           </p>
+          <p>
+            When you sign up for our weekly lineup email, we receive only your email address. We use it to send you the
+            new Crumbl lineup once a week, and you can ask us to remove it at any time by replying to any email or
+            writing to <Mail />.
+          </p>
           <h3>Information collected automatically</h3>
           <p>
             Like almost every website, our servers and security service record basic technical information when a page
@@ -212,7 +217,7 @@ export default function Privacy() {
                 </tr>
                 <tr>
                   <td><a href="https://web3forms.com/privacy" rel="noopener nofollow">Web3Forms</a></td>
-                  <td>Delivers contact form messages to our inbox</td>
+                  <td>Delivers contact form messages and weekly email signups to our inbox</td>
                   <td>Your name, email, topic and message</td>
                 </tr>
                 <tr>
