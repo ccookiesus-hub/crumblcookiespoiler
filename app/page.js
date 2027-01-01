@@ -177,7 +177,7 @@ export default function Home() {
               "@type": "MenuItem",
               name: x.name,
               description: x.desc,
-              ...(x.img ? { image: x.img } : {}),
+              ...(x.img ? { image: `${SITE}${x.img}` } : {}),
               ...(x.cal ? { nutrition: { "@type": "NutritionInformation", calories: `${x.cal} calories` } } : {}),
             })),
           },
@@ -188,7 +188,7 @@ export default function Home() {
               "@type": "MenuItem",
               name: x.name,
               description: x.desc,
-              ...(x.img ? { image: x.img } : {}),
+              ...(x.img ? { image: `${SITE}${x.img}` } : {}),
               ...(x.cal ? { nutrition: { "@type": "NutritionInformation", calories: `${x.cal} calories` } } : {}),
             })),
           },
@@ -303,7 +303,7 @@ export default function Home() {
           {items.map((x) => (
             <li key={x.name} className="card" id={slug(x.name)}>
               <div className="card-art">
-                <FlavorImage item={x} size={132} />
+                <FlavorImage item={{ name: x.name, art: x.art, img: x.img, img_small: x.img_small }} size={132} />
               </div>
               <div className="card-body">
                 <p className="card-meta">

@@ -19,12 +19,13 @@ export default function FlavorImage({ item, size = 132 }) {
     <img
       ref={ref}
       src={item.img}
+      srcSet={item.img_small ? `${item.img_small} 240w, ${item.img} 480w` : undefined}
+      sizes={`${size}px`}
       alt={`${item.name} from Crumbl`}
       width={size}
       height={size}
       loading="lazy"
       decoding="async"
-      referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
       className="flavor-photo"
     />
