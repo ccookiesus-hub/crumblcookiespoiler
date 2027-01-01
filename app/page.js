@@ -1,4 +1,4 @@
-import CookieArt from "./components/CookieArt";
+import FlavorImage from "./components/FlavorImage";
 import Countdown from "./components/Countdown";
 import NewsletterForm from "./components/NewsletterForm";
 import { getWeeks, formatRangeShort, formatDate, changes } from "../lib/weeks";
@@ -177,6 +177,7 @@ export default function Home() {
               "@type": "MenuItem",
               name: x.name,
               description: x.desc,
+              ...(x.img ? { image: x.img } : {}),
               ...(x.cal ? { nutrition: { "@type": "NutritionInformation", calories: `${x.cal} calories` } } : {}),
             })),
           },
@@ -187,6 +188,7 @@ export default function Home() {
               "@type": "MenuItem",
               name: x.name,
               description: x.desc,
+              ...(x.img ? { image: x.img } : {}),
               ...(x.cal ? { nutrition: { "@type": "NutritionInformation", calories: `${x.cal} calories` } } : {}),
             })),
           },
@@ -301,7 +303,7 @@ export default function Home() {
           {items.map((x) => (
             <li key={x.name} className="card" id={slug(x.name)}>
               <div className="card-art">
-                <CookieArt art={x.art} name={x.name} size={132} />
+                <FlavorImage item={x} size={132} />
               </div>
               <div className="card-body">
                 <p className="card-meta">
