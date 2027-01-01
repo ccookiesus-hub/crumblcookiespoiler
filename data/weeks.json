@@ -1,0 +1,280 @@
+{
+ "updated": "2027-01-01",
+ "weeks": [
+  {
+   "start": "2026-12-21",
+   "end": "2026-12-26",
+   "status": "verified",
+   "source": "Two independent menu trackers with matching lists",
+   "items": [
+    {
+     "name": "Ho Hos Cookie",
+     "kind": "Cookie",
+     "slot": "rotating"
+    },
+    {
+     "name": "S'mores Brownie Cookie",
+     "kind": "Cookie",
+     "slot": "rotating"
+    },
+    {
+     "name": "Holiday Cake Batter Cookie",
+     "kind": "Cookie",
+     "slot": "rotating"
+    },
+    {
+     "name": "The Cookie That Stole Christmas",
+     "kind": "Cookie",
+     "slot": "rotating"
+    },
+    {
+     "name": "Cookies & Cream Cheesecake",
+     "kind": "Cheesecake",
+     "slot": "rotating"
+    },
+    {
+     "name": "Cookies & Milk Tres Leches Cake",
+     "kind": "Cake",
+     "slot": "rotating"
+    },
+    {
+     "name": "Frosty Cocoa Cake: Candy Cane",
+     "kind": "Cake cup",
+     "slot": "rotating"
+    },
+    {
+     "name": "Chocolate Chip Cookie",
+     "kind": "Cookie",
+     "slot": "classic"
+    },
+    {
+     "name": "Pink Sugar Cookie",
+     "kind": "Cookie",
+     "slot": "classic"
+    },
+    {
+     "name": "Chocolate Chip Cookie Thin",
+     "kind": "Cookie Thin",
+     "slot": "thin"
+    }
+   ],
+   "checked": "2026-12-30",
+   "theme": "Crumbl's Christmas lineup"
+  },
+  {
+   "start": "2026-12-28",
+   "end": "2027-01-02",
+   "status": "verified",
+   "source": "Crumbl's official store menu on crumblcookies.com",
+   "checked": "2027-01-01",
+   "note": "Last lineup of 2026.",
+   "items": [
+    {
+     "name": "Strawberry Tres Leches Cake",
+     "kind": "Cake",
+     "slot": "rotating",
+     "desc": "A fluffy strawberry sponge soaked in three-milk sauce, topped with strawberry jam, whipped cream and a dusting of freeze-dried strawberry.",
+     "art": {
+      "shape": "cake",
+      "base": "#f6c9cf",
+      "top": "#fff7f2",
+      "bits": "#d9475b"
+     },
+     "cal": 780,
+     "served": "Chilled",
+     "tag": "Returning",
+     "note": "If you liked Crumbl's classic Tres Leches, this is the fruitier version. Eat it with a fork and keep it cold."
+    },
+    {
+     "name": "White Drop Cookie ft. Hershey's Cookies 'n' Creme",
+     "kind": "Cookie",
+     "slot": "rotating",
+     "desc": "A cookies-and-cream base covered with melted Hershey's Cookies 'n' Creme and white chips, finished with a piece of the candy bar on top.",
+     "art": {
+      "shape": "cookie",
+      "base": "#d8c7b0",
+      "top": "#faf6ef",
+      "bits": "#2b2522"
+     },
+     "cal": 740,
+     "note": "It's the pick for anyone who loves white chocolate more than milk chocolate."
+    },
+    {
+     "name": "Snickerdoodle Skillet Cookie",
+     "kind": "Cookie",
+     "slot": "rotating",
+     "desc": "A cinnamon-sugar vanilla cookie topped with a scoop of cinnamon mousse, a white drizzle and cinnamon crumble.",
+     "art": {
+      "shape": "cookie",
+      "base": "#e3b878",
+      "top": "#f7e7cf",
+      "bits": "#a4622b"
+     },
+     "cal": 690,
+     "note": "Think of a classic snickerdoodle turned into a spoon dessert."
+    },
+    {
+     "name": "Cookie Dough Cookie",
+     "kind": "Cookie",
+     "slot": "rotating",
+     "desc": "A brown sugar cookie piled with cookie dough frosting and chunks of cookie dough.",
+     "art": {
+      "shape": "cookie",
+      "base": "#d9a565",
+      "top": "#efd2a4",
+      "bits": "#5a3720"
+     },
+     "cal": 850,
+     "note": "It's the richest cookie on this week's menu, so it's a good one to split."
+    },
+    {
+     "name": "Pink Velvet Cake Cookie",
+     "kind": "Cookie",
+     "slot": "rotating",
+     "desc": "A soft, cake-style pink velvet cookie with cream cheese frosting and pink cake crumbs on top.",
+     "art": {
+      "shape": "cookie",
+      "base": "#e87a95",
+      "top": "#fbf1ec",
+      "bits": "#e87a95"
+     },
+     "cal": 690,
+     "note": "It tastes more like a cupcake than a crisp cookie."
+    },
+    {
+     "name": "Galaxy Brownie Cookie",
+     "kind": "Cookie",
+     "slot": "rotating",
+     "desc": "A chewy brownie cookie under a fudge glaze, scattered with rainbow candy pieces.",
+     "art": {
+      "shape": "cookie",
+      "base": "#4a2c1d",
+      "top": "#2e1a10",
+      "bits": "rainbow"
+     },
+     "cal": 630,
+     "tag": "Returning",
+     "note": "At 630 calories, it's the lightest of this week's rotating flavors."
+    },
+    {
+     "name": "Frosty Cocoa Cake: Caramel Toffee",
+     "kind": "Cake cup",
+     "slot": "rotating",
+     "desc": "Layers of caramel cake, cocoa and marshmallow mousse, toffee bits and caramel, topped with a toasted marshmallow.",
+     "art": {
+      "shape": "cup",
+      "base": "#8a5a36",
+      "top": "#f4e6d3",
+      "bits": "#c98a3c"
+     },
+     "cal": 1030,
+     "note": "It's the highest-calorie item on the menu this week and easily serves two or more."
+    },
+    {
+     "name": "New Year's Eve Pink Sugar Cookie",
+     "kind": "Cookie",
+     "slot": "classic",
+     "desc": "Crumbl's almond pink sugar cookie, dressed up for the holiday with a dusting of edible gold.",
+     "art": {
+      "shape": "cookie",
+      "base": "#f1dcbc",
+      "top": "#f7b6c8",
+      "bits": "#d4a531"
+     },
+     "cal": 760,
+     "served": "Chilled",
+     "note": "Same soft center and almond frosting as the regular Pink Sugar."
+    },
+    {
+     "name": "Chocolate Chip Cookie",
+     "kind": "Cookie",
+     "slot": "classic",
+     "desc": "Crumbl's brown sugar dough loaded with milk and semi-sweet chocolate.",
+     "art": {
+      "shape": "cookie",
+      "base": "#d9a565",
+      "top": null,
+      "bits": "#3a2214"
+     },
+     "cal": 540,
+     "served": "Warm",
+     "note": "It's on the menu every week."
+    },
+    {
+     "name": "Chocolate Chip Cookie Thin",
+     "kind": "Cookie Thin",
+     "slot": "thin",
+     "desc": "A thin chocolate chip cookie with crisp, caramelized edges and a chewy middle.",
+     "art": {
+      "shape": "thin",
+      "base": "#c98d4c",
+      "top": null,
+      "bits": "#3a2214"
+     },
+     "cal": 170,
+     "note": "At 170 calories, it's the lightest item on the Crumbl menu."
+    }
+   ],
+   "theme": "It's the last lineup of 2026: seven limited-time flavors plus three everyday cookies.",
+   "lead": "This week's Crumbl flavors lean into New Year's treats: two chilled cakes, a cookies-and-cream candy-bar cookie and a gold-dusted pink sugar cookie.",
+   "changedNote": "The Pink Sugar Cookie is now the New Year's Eve Pink Sugar Cookie, with a dusting of edible gold.",
+   "pick": {
+    "name": "Strawberry Tres Leches Cake",
+    "why": "On Crumbl's own site it has a 4.64 average rating from more than 14,700 reviews. If you want a cookie rather than a cake, try the White Drop Cookie ft. Hershey's Cookies 'n' Creme."
+   },
+   "chipNote": "Not this week: the everyday Chocolate Chip Cookie is still on the menu through Jan 2. Sporked reports that starting in 2027 it will switch each week between the Milk Chocolate Chip and the Semi-Sweet Chocolate Chunk, and fan spoilers already list the Semi-Sweet Chocolate Chunk Cookie for Jan 4 – 9."
+  },
+  {
+   "start": "2027-01-04",
+   "end": "2027-01-09",
+   "status": "rumor",
+   "source": "Several fan spoiler lists agree on these six flavors. One tracker lists a different set.",
+   "checked": "2027-01-01",
+   "items": [
+    {
+     "name": "Chocolate Monster Cookie",
+     "kind": "Cookie",
+     "slot": "rotating",
+     "label": "Rumor"
+    },
+    {
+     "name": "Dubai Style Chocolate Cheesecake",
+     "kind": "Cheesecake",
+     "slot": "rotating",
+     "label": "Rumor"
+    },
+    {
+     "name": "Strawberry Shortcake Roll Cookie",
+     "kind": "Cookie",
+     "slot": "rotating",
+     "label": "Rumor"
+    },
+    {
+     "name": "Cinnamon Crunch Cookie",
+     "kind": "Cookie",
+     "slot": "rotating",
+     "label": "Rumor"
+    },
+    {
+     "name": "Kentucky Butter Cake Cookie",
+     "kind": "Cookie",
+     "slot": "rotating",
+     "label": "Rumor"
+    },
+    {
+     "name": "Semi-Sweet Chocolate Chunk Cookie",
+     "kind": "Cookie",
+     "slot": "classic",
+     "label": "Rumor"
+    }
+   ],
+   "reveal": "2027-01-03",
+   "caution": "One tracker lists a different set for this week, so expect changes until Sunday."
+  }
+ ],
+ "notice": {
+  "until": "2027-01-01",
+  "title": "Happy New Year!",
+  "text": "Many Crumbl bakeries are closed today, Friday, Jan 1. This lineup is available through Saturday, Jan 2. Check your store's hours in the Crumbl app before you go."
+ }
+}
