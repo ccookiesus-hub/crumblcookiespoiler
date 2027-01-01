@@ -22,6 +22,7 @@ export default function FlavorImage({ item, size = 132 }) {
       srcSet={item.img_small ? `${item.img_small} 240w, ${item.img} 480w` : undefined}
       sizes={`${size}px`}
       alt={item.alt || `Crumbl ${item.name}`}
+      title={item.alt || `Crumbl ${item.name}`}
       width={size}
       height={size}
       loading="lazy"

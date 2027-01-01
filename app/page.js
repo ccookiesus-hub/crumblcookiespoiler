@@ -219,25 +219,44 @@ export default function Home() {
       )}
 
       <section className="wrap hero-home">
-        <p className="byline">
-          <span>Last checked {checked}</span>
-          <span aria-hidden="true">·</span>
-          <span>
-            By <a href="/about">{AUTHOR.name}</a>
-          </span>
-        </p>
-        <h1>
-          Crumbl Cookies Menu This Week: Flavors, Prices &amp; Calories{" "}
-          <span className="h1-date">({range})</span>
-        </h1>
-        <p className="answer-lead">
-          The Crumbl cookies menu this week ({range}) has {items.length} desserts: {listText(items)}.
-        </p>
-        <p className="lead">
-          {current.theme} Below you'll find what each one tastes like, its calories, what changed from last week, and the
-          early spoilers for next week. Whether you search for the Crumbl or the &ldquo;crumble&rdquo; cookies menu, this page is
-          checked against the official Crumbl app every Monday.
-        </p>
+        <div className="hero-top">
+          <div className="hero-text">
+            <p className="byline">
+              <span>Last checked {checked}</span>
+              <span aria-hidden="true">·</span>
+              <span>
+                By <a href="/about">{AUTHOR.name}</a>
+              </span>
+            </p>
+            <h1>
+              Crumbl Cookies Menu This Week: Flavors, Prices &amp; Calories{" "}
+              <span className="h1-date">({range})</span>
+            </h1>
+            <p className="answer-lead">
+              The Crumbl cookies menu this week ({range}) has {items.length} desserts: {listText(items)}.
+            </p>
+            <p className="lead">
+              {current.theme} Below you'll find what each one tastes like, its calories, what changed from last week, and
+              the early spoilers for next week. Whether you search for the Crumbl or the &ldquo;crumble&rdquo; cookies
+              menu, this page is checked against the official Crumbl app every Monday.
+            </p>
+          </div>
+          {current.hero && (
+            <figure className="hero-figure">
+              <img
+                src={current.hero}
+                srcSet={current.hero_small ? `${current.hero_small} 560w, ${current.hero} 900w` : undefined}
+                sizes="(max-width: 900px) 90vw, 440px"
+                width="440"
+                height="440"
+                alt={`Crumbl cookies this week, ${range}`}
+                title={`Crumbl cookies this week, ${range}`}
+                fetchPriority="high"
+                decoding="async"
+              />
+            </figure>
+          )}
+        </div>
 
         <dl className="facts">
           <div>
@@ -651,7 +670,7 @@ export default function Home() {
       <section className="wrap block" id="who-checks">
         <h2>Who Checks This Page</h2>
         <div className="author-card author-card-sm">
-          <img className="author-photo" src={AUTHOR.image} alt={`${AUTHOR.name}, ${AUTHOR.role}`} width="120" height="120" />
+          <img className="author-photo" src={AUTHOR.image} alt={`${AUTHOR.name}, ${AUTHOR.role}`} title={`${AUTHOR.name}, ${AUTHOR.role}`} width="120" height="120" />
           <div className="author-body">
             <p className="author-name">
               <a href="/about">{AUTHOR.name}</a>

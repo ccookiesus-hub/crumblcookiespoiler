@@ -123,7 +123,7 @@ export default function Contact() {
             <p className="muted">Weekend messages are answered on Monday.</p>
           </div>
           <div className="side-card person">
-            <img src={AUTHOR.image} alt="Miles Leo, author and editor of Crumbl Cookie Spoiler" width="56" height="56" />
+            <img src={AUTHOR.image} alt="Miles Leo, author and editor of Crumbl Cookie Spoiler" title="Miles Leo, author and editor of Crumbl Cookie Spoiler" width="56" height="56" />
             <div>
               <p className="side-name">Miles Leo</p>
               <p className="muted">Author &amp; Editor, reads every message</p>

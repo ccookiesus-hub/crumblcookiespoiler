@@ -139,6 +139,7 @@ export default function About() {
           <img
             src={AUTHOR.image}
             alt="Miles Leo, author and editor of Crumbl Cookie Spoiler"
+            title="Miles Leo, author and editor of Crumbl Cookie Spoiler"
             width="160"
             height="160"
             className="author-photo"
